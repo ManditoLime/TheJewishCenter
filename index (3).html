@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Jewish Center • Chabad of Hollywood, FL</title>
+  <meta name="description" content="A warm Chabad community open to every Jew. Daily minyanim, Torah classes, Shabbos meals & holiday celebrations in Hollywood & Fort Lauderdale, FL.">
+  <link rel="icon" href="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png" alt="The Jewish Center Logo">
+        <div class="nav-logo-text">
+          <span class="nav-title">The Jewish Center</span>
+          <span class="nav-sub">Chabad of Hollywood, FL</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="schedule.html" class="nav-link">Schedule</a>
+        <a href="programs.html" class="nav-link">Programs</a>
+        <a href="events.html" class="nav-link nav-events-link"><span class="events-dot"></span>Events</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="donate.html" class="nav-donate">💙 Donate</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://static.wixstatic.com/media/acf47b_86632d055bc145329c77b1a33f67d3cb~mv2.jpg" alt="The Jewish Center" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hollywood &amp; Fort Lauderdale, FL</p>
+      <h1 class="hero-title">Welcome<br><em>Home</em></h1>
+      <p class="hero-sub">A warm Chabad community — open to every Jew, at every stage of the journey.</p>
+      <div class="hero-btns">
+        <a href="events.html" class="btn-primary"><span class="events-dot-sm"></span>Upcoming Events</a>
+        <a href="schedule.html" class="btn-ghost">This Shabbos ↓</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- Quick Events Ticker -->
+  <section class="quick-events">
+    <div class="qe-inner">
+      <div class="qe-label"><span class="events-dot"></span><strong>Weekly</strong></div>
+      <div class="qe-items">
+        <div class="qe-item"><span class="qe-date">Mon</span><span class="qe-name">Torah &amp; Tea — 9:00 PM</span></div>
+        <div class="qe-divider">·</div>
+        <div class="qe-item"><span class="qe-date">Tue</span><span class="qe-name">Women's Tanya Class — 8:00 PM</span></div>
+        <div class="qe-divider">·</div>
+        <div class="qe-item"><span class="qe-date">Wed</span><span class="qe-name">Men's Parliament — 7:00 PM</span></div>
+        <div class="qe-divider">·</div>
+        <div class="qe-item"><span class="qe-date">Daily</span><span class="qe-name">Shacharit — 9:00 AM</span></div>
+      </div>
+      <a href="events.html" class="qe-cta">See All →</a>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="quick-links">
+    <div class="container">
+      <div class="ql-grid">
+        <a href="schedule.html" class="ql-card">
+          <div class="ql-icon">🕍</div>
+          <h3>Minyan Schedule</h3>
+          <p>Daily Shacharit, Mincha & Maariv times</p>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="events.html" class="ql-card ql-featured">
+          <div class="ql-icon">✨</div>
+          <h3>Events &amp; Programs</h3>
+          <p>Classes, Shabbos dinners & celebrations</p>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="about.html" class="ql-card">
+          <div class="ql-icon">🤝</div>
+          <h3>Our Community</h3>
+          <p>Learn about the Rabbi & our mission</p>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="donate.html" class="ql-card">
+          <div class="ql-icon">💙</div>
+          <h3>Support Us</h3>
+          <p>Help us spread light in South Florida</p>
+          <span class="ql-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shabbos Times (live from Hebcal) -->
+  <section class="shabbos-banner">
+    <div class="container">
+      <div class="shabbos-inner">
+        <div class="shabbos-text">
+          <h2>This Shabbos</h2>
+          <p>Candle lighting & Havdalah — Hollywood, FL</p>
+          <p class="shabbos-parasha parasha-name"></p>
+        </div>
+        <div class="shabbos-times">
+          <div class="shabbos-time-item">
+            <span class="st-label">🕯 Candle Lighting</span>
+            <span class="st-value" id="candle-time">Loading…</span>
+            <span class="sched-note candle-date"></span>
+          </div>
+          <div class="shabbos-time-item">
+            <span class="st-label">⭐ Shabbos Ends</span>
+            <span class="st-value" id="havdalah-time">Loading…</span>
+          </div>
+        </div>
+        <a href="schedule.html" class="btn-secondary">Full Schedule →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Snippet -->
+  <section class="about-snippet">
+    <div class="container">
+      <div class="as-grid">
+        <div class="as-img-wrap">
+          <img src="https://static.wixstatic.com/media/acf47b_86632d055bc145329c77b1a33f67d3cb~mv2.jpg" alt="The Jewish Center community" class="as-img">
+          <div class="as-quote-card">
+            <p>"Every Jew has a spark of G‑d within them.<br>Our mission is to help it shine."</p>
+          </div>
+        </div>
+        <div class="as-text">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title">A Home for <em>Every</em> Jew</h2>
+          <p>The Jewish Center is a warm, welcoming Chabad House in Hollywood, Florida — serving the greater Fort Lauderdale area. We believe every Jew belongs, regardless of background or observance level.</p>
+          <p>We offer daily minyanim, inspiring Torah classes, youth programs, Shabbos meals, and joyful holiday celebrations — year-round.</p>
+          <a href="about.html" class="btn-secondary">Our Story →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Jewish Holidays -->
+  <section class="holiday-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Jewish Calendar</p>
+        <h2>Upcoming Holidays</h2>
+        <p>Holidays and Shabbat times automatically update from the Jewish calendar</p>
+      </div>
+      <div class="holiday-grid" id="holiday-list">
+        <p style="color:var(--text-muted);font-size:.9rem">Loading holidays…</p>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <a href="schedule.html" class="btn-secondary">Full Holiday Calendar →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png" alt="Logo" class="footer-logo">
+          <p class="footer-tagline">The Jewish Center<br>Chabad of Hollywood, FL</p>
+          <p style="margin-top:12px;font-size:.85rem;color:rgba(255,255,255,.45)">Building Community,<br>Inspiring Souls.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="media.html">Media</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <p>3391 Griffin Rd<br>Fort Lauderdale, FL 33312</p>
+          <a href="tel:+19547324286">📞 (954) 732-4286</a>
+          <a href="https://maps.google.com/?q=3391+Griffin+Rd+Fort+Lauderdale+FL" target="_blank" class="footer-map-link">Get Directions →</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="donate.html">Donate</a>
+          <a href="admin.html">Admin Portal</a>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=100091510834733" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/the_jewish_center_" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/19547324286" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Jewish Center Chabad of Hollywood, FL — 3391 Griffin Rd, Fort Lauderdale, FL 33312</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule — The Jewish Center • Chabad of Hollywood, FL</title>
+  <link rel="icon" href="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png" alt="Logo">
+        <div class="nav-logo-text">
+          <span class="nav-title">The Jewish Center</span>
+          <span class="nav-sub">Chabad of Hollywood, FL</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="schedule.html" class="nav-link active">Schedule</a>
+        <a href="programs.html" class="nav-link">Programs</a>
+        <a href="events.html" class="nav-link nav-events-link"><span class="events-dot"></span>Events</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="donate.html" class="nav-donate">💙 Donate</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <p class="section-eyebrow">3391 Griffin Rd, Fort Lauderdale, FL 33312</p>
+      <h1>Prayer Schedule</h1>
+      <p>Daily minyanim, weekly classes & Shabbat times — all in one place</p>
+    </div>
+  </div>
+
+  <!-- Live Shabbat Banner -->
+  <section class="shabbos-banner">
+    <div class="container">
+      <div class="shabbos-inner">
+        <div class="shabbos-text">
+          <h2>This Shabbos</h2>
+          <p>Live times for Hollywood, FL — updated weekly</p>
+          <p class="shabbos-parasha parasha-name" style="margin-top:4px"></p>
+        </div>
+        <div class="shabbos-times">
+          <div class="shabbos-time-item">
+            <span class="st-label"><span class="sched-live-badge">Live</span> Candle Lighting</span>
+            <span class="st-value" id="candle-time">—</span>
+            <span class="sched-note candle-date"></span>
+          </div>
+          <div class="shabbos-time-item">
+            <span class="st-label">Shabbos Ends / Havdalah</span>
+            <span class="st-value" id="havdalah-time">—</span>
+          </div>
+        </div>
+        <div>
+          <p style="font-size:.8rem;color:var(--text-muted);margin-bottom:8px">Times via Chabad.org / Hebcal</p>
+          <a href="https://www.chabad.org/calendar/zmanim/zmanim_cdo/aid/6256/jewish/Zmanim-and-Candle-Lighting-Times.htm" target="_blank" class="btn-secondary" style="font-size:.82rem;padding:8px 18px">Chabad.org Times →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily Prayer Times -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Daily Services</p>
+        <h2>Minyan Schedule</h2>
+        <p>All services held at 3391 Griffin Rd, Fort Lauderdale</p>
+      </div>
+      <div class="schedule-grid">
+
+        <!-- Weekday -->
+        <div class="schedule-card">
+          <h3>☀️ Weekday Prayers</h3>
+          <ul class="schedule-list">
+            <li>
+              <div><span class="sched-name">Shacharit</span><span class="sched-note">Sun–Fri</span></div>
+              <span class="sched-time">9:00 AM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Mincha</span><span class="sched-note">Weekdays</span></div>
+              <span class="sched-time">6:30 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Maariv</span><span class="sched-note">Follows Mincha</span></div>
+              <span class="sched-time">~6:50 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Tehillim</span><span class="sched-note">After Shacharit</span></div>
+              <span class="sched-time">Daily</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Weekly Classes -->
+        <div class="schedule-card">
+          <h3>📚 Weekly Classes</h3>
+          <ul class="schedule-list">
+            <li>
+              <div><span class="sched-name">Torah &amp; Tea</span><span class="sched-note">Monday evenings</span></div>
+              <span class="sched-time">9:00 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Women's Tanya</span><span class="sched-note">Tuesday evenings</span></div>
+              <span class="sched-time">8:00 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Men's Parliament</span><span class="sched-note">Wednesday evenings</span></div>
+              <span class="sched-time">7:00 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Mommy &amp; Me</span><span class="sched-note">Tuesday mornings</span></div>
+              <span class="sched-time">Morning</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Shabbos (live) -->
+        <div class="schedule-card shabbat-card">
+          <h3>🕯 Shabbos Times</h3>
+          <div class="sched-live-badge" style="margin-bottom:16px">Live — auto-updated</div>
+          <ul class="schedule-list">
+            <li>
+              <div><span class="sched-name">Candle Lighting</span><span class="sched-note candle-date">This Friday</span></div>
+              <span class="sched-time" style="background:rgba(200,146,42,0.25);color:var(--gold-light)" id="candle-time-2">—</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Kabbalat Shabbat</span><span class="sched-note">Friday evening</span></div>
+              <span class="sched-time" style="background:rgba(200,146,42,0.25);color:var(--gold-light)">6:30 PM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Shabbos Shacharit</span><span class="sched-note">Saturday morning</span></div>
+              <span class="sched-time" style="background:rgba(200,146,42,0.25);color:var(--gold-light)">10:00 AM</span>
+            </li>
+            <li>
+              <div><span class="sched-name">Shabbos Ends</span><span class="sched-note" id="havdalah-note">Havdalah</span></div>
+              <span class="sched-time" style="background:rgba(200,146,42,0.25);color:var(--gold-light)" id="havdalah-time-2">—</span>
+            </li>
+          </ul>
+          <p style="font-size:.78rem;color:rgba(255,255,255,.4);margin-top:16px">Times calculated for Hollywood, FL 33312</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Jewish Holidays -->
+  <section class="holiday-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Jewish Calendar</p>
+        <h2>Upcoming Jewish Holidays</h2>
+        <p>Auto-updated from the Jewish calendar for Hollywood, FL</p>
+      </div>
+      <div class="holiday-grid" id="holiday-list">
+        <p style="color:var(--text-muted)">Loading holidays…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Zmanim (prayer times) info -->
+  <section class="section-pad" style="background:white;border-top:1px solid var(--stone)">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Halachic Times</p>
+        <h2>Daily Zmanim</h2>
+        <p>Sunrise, Shema deadlines, Mincha times & more</p>
+      </div>
+      <div style="text-align:center;max-width:560px;margin:0 auto">
+        <p style="color:var(--text-muted);margin-bottom:32px;font-size:.95rem">For precise daily halachic times (zmanim) for Hollywood, FL — including sunrise, Shema, Mincha Gedola, and more — visit Chabad.org:</p>
+        <a href="https://www.chabad.org/calendar/zmanim/zmanim_cdo/aid/6256/jewish/Zmanim-and-Candle-Lighting-Times.htm" target="_blank" class="btn-primary" style="display:inline-flex;gap:10px">
+          <i class="fas fa-clock"></i> View Full Zmanim on Chabad.org
+        </a>
+        <p style="margin-top:20px;font-size:.82rem;color:var(--text-muted)">Or call us: <a href="tel:+19547324286" style="color:var(--gold)">(954) 732-4286</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://static.wixstatic.com/media/acf47b_30a81542bea74b5fbe4e4bc3c9cff5f3~mv2.png" alt="Logo" class="footer-logo">
+          <p class="footer-tagline">The Jewish Center<br>Chabad of Hollywood, FL</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="index.html">Home</a><a href="about.html">About</a>
+          <a href="schedule.html">Schedule</a><a href="programs.html">Programs</a>
+          <a href="events.html">Events</a><a href="media.html">Media</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <p>3391 Griffin Rd<br>Fort Lauderdale, FL 33312</p>
+          <a href="tel:+19547324286">(954) 732-4286</a>
+          <a href="https://maps.google.com/?q=3391+Griffin+Rd+Fort+Lauderdale+FL" target="_blank" class="footer-map-link">Get Directions →</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="contact.html">Contact Us</a><a href="donate.html">Donate</a>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=100091510834733" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/the_jewish_center_" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/19547324286" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Jewish Center Chabad of Hollywood, FL</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script>
+    // Mirror candle/havdalah times to secondary IDs on this page
+    const observer = new MutationObserver(() => {
+      const c = document.getElementById('candle-time');
+      const h = document.getElementById('havdalah-time');
+      const c2 = document.getElementById('candle-time-2');
+      const h2 = document.getElementById('havdalah-time-2');
+      if (c && c2) c2.textContent = c.textContent;
+      if (h && h2) h2.textContent = h.textContent;
+    });
+    const ct = document.getElementById('candle-time');
+    if (ct) observer.observe(ct, { childList: true, subtree: true, characterData: true });
+  </script>
+</body>
+</html>
